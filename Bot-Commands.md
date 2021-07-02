@@ -1,21 +1,23 @@
-## Administration
+## Legend
+
+### Administration
 * `!leavegroup [group id]`  
   Leaves a group, supergroup, or channel.
 
-## Attacks
+### Attacks
 
-## Calculations
+### Calculations
 
-## Communications
+### Communications
 
-## Growth
+### Growth
 
-## Intelligence
+### Intelligence
 
-## Members
+### Members
 
-## Scans
+### Scans
 
-## Ships
+### Ships
 
-## Fun
+### Fun

@@ -6,13 +6,13 @@
 * `!` Public Reply
 * `.` Private Reply
 
-## Commands
+## Built-in
 * `!help` 
   Shows list of commands.
 * `!links` 
   Shows web links.
 
-## Command Modules
+## Modules
 ### Administration
 * `!leavegroup [group_id]` 
   Leaves a group, supergroup, or channel.

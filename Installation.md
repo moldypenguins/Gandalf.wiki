@@ -12,11 +12,13 @@
 
 ## Server Setup
 * login [ROOTUSER]
->  #set hostname  
->  hostname  
->  hostnamectl set-hostname [HOSTNAME]  
->  hostnamectl 
->  vi /etc/hostname 
->    [HOSTNAME] 
->  vi /etc/hosts 
->    [IPADDRESS] [HOSTNAME] [NAME] 
+```javascript
+  #set hostname  
+  hostname  
+  hostnamectl set-hostname [HOSTNAME]  
+  hostnamectl 
+  vi /etc/hostname 
+    [HOSTNAME] 
+  vi /etc/hosts 
+    [IPADDRESS] [HOSTNAME] [NAME] 
+```

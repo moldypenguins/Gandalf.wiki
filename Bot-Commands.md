@@ -1,6 +1,6 @@
 ## Legend
-* Required Parameter
-* Optional Parameter 
+* `<>` Required Parameter
+* `[]` Optional Parameter 
 
 ## Commands
 * `!help` 

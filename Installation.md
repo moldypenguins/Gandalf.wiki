@@ -1,4 +1,4 @@
-#Ubuntu 20.04
+# Ubuntu 20.04
 
 ## Parameters
 * [HOSTNAME] = domain.com

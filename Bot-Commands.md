@@ -40,6 +40,7 @@
 * `!loosecunts` 
 
 ### Intelligence
+* `!lookup [@tg_user|pa_nick|x.y.z]`
 * `!intel <x:y|x:y:z> [alliance] [nick]` Displays or sets intel for given coords.
 * `!spam <alliance>` 
 * `!spamset <alliance> <coords_list>` Set alliance for multiple coords at once.
@@ -47,7 +48,6 @@
 
 ### Members
 * `!contact <pa_nick>` Displays a users TG username.
-* `!lookup [@tg_user|pa_nick|x.y.z]`
 
 ### Scans
 * `!req <x:y:z> <p+d+n+j+a>` Request scan(s) for given coords.
@@ -60,6 +60,7 @@
 * `!stop <number> <ship>` Calculates the required defense to the specified number of ships.
 * `!cost <number> <ship>` Calculates the cost of producing the specified number of ships.
 * `!afford <x:y:z> <ship>` Calculates the number of a certain ship the planet can produce based on the most recent planet scan.
-
+* `!ship <ship>` Displays the stats of the specified ship.
+* `!launch <class|eta> <LT>` Calculates when ships should be launched to land at LT.
 
 ### Fun

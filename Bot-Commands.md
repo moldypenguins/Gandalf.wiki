@@ -28,10 +28,18 @@
 * `!refsvsfcs <roids> <metal ref #> <crystal ref #> <eonium ref #> <FC #> <gov> <mining population> <cores>` Calculates if you should be building refs or fcs based on inputs
 
 ### Communications
+* `!call [@tg_user]` Calls a user via twilio
 
 ### Growth
+* `!epenis [@tg_user]` 
+* `!bigdicks` 
+* `!loosecunts` 
 
 ### Intelligence
+* `!intel <x:y|x:y:z> [alliance] [nick]` Displays or sets intel for given coords.
+* `!spam <alliance>` 
+* `!spamset <alliance> <coords_list>` Set alliance for multiple coords at once.
+* `!oomph <alliance> <ship_class>` List alliance ship counts versus given ship class.
 
 ### Members
 

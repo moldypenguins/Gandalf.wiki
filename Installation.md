@@ -12,7 +12,7 @@
 
 ## Server Setup
 * login [ROOTUSER]
-```javascript
+```bash
   #set hostname  
   hostname  
   hostnamectl set-hostname [HOSTNAME]  

@@ -12,7 +12,7 @@
 
 ## Server Setup
 * Login [ROOTUSER]
-> set hostname 
+### set hostname 
 ```bash 
 hostname  
 hostnamectl set-hostname [HOSTNAME]  

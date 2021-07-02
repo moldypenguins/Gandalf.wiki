@@ -2,7 +2,7 @@
 * `<>` Required Parameter
 * `[]` Optional Parameter 
 
-## Command Characters
+## Characters
 * `!` Public Reply
 * `.` Private Reply
 

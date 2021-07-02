@@ -115,3 +115,30 @@ sudo npm install -g nodemon
 ```
 
 ## Bot Setup
+```bash
+#git clone https://github.com/moldypenguins/Gandalf MiddleEarth
+wget https://github.com/moldypenguins/Gandalf/archive/refs/tags/v0.4.5-beta.tar.gz
+mkdir MiddleEarth
+tar -xf v0.4.5-beta.tar.gz -C MiddleEarth
+mv MiddleEarth/Gandalf-0.4.5-beta/* MiddleEarth/
+mv MiddleEarth/Gandalf-0.4.5-beta/.idea/ MiddleEarth/
+mv MiddleEarth/Gandalf-0.4.5-beta/.gitignore MiddleEarth/
+mv MiddleEarth/Gandalf-0.4.5-beta/.github/ MiddleEarth/
+rm -R MiddleEarth/Gandalf-0.4.5-beta/
+cd MiddleEarth
+ll
+sudo npm install
+sudo npm audit fix
+#create config.js
+cp config.example.js config.js
+vi config.js
+#create page content
+cp views/content/dashboard.example.html views/content/dashboard.html
+vi views/content/dashboard.html
+#do the same for the remaining content files...
+
+cd ssl/
+openssl req -new -newkey rsa:2048 -nodes -keyout yourdomain.key -out yourdomain.csr
+
+cd ~
+```

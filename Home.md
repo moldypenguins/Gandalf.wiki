@@ -1,2 +1,2 @@
-![Logo](https://imgur.com/a/vsm1qkg) 
+[Imgur](https://imgur.com/SNQjhh4)
 # Gandalf Wiki

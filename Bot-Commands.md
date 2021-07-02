@@ -3,14 +3,14 @@
 * Optional Parameter 
 
 ## Commands
-* `!help`
+* `!help` 
   Shows list of commands.
-* `!links`
+* `!links` 
   Shows web links.
 
 ## Command Modules
 ### Administration
-* `!leavegroup [group id]`  
+* `!leavegroup [group_id]` 
   Leaves a group, supergroup, or channel.
 
 ### Attacks

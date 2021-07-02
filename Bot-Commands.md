@@ -64,3 +64,4 @@
 * `!launch <class|eta> <land_tick>` Calculates when ships should be launched to land at land tick.
 
 ### Fun
+* `!gief <phrase>` Displays a random gifphy using given phrase

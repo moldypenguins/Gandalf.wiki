@@ -1,5 +1,6 @@
 ## Legend
 
+## Commands
 ### Administration
 * `!leavegroup [group id]`  
   Leaves a group, supergroup, or channel.

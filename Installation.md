@@ -13,12 +13,12 @@
 ## Server Setup
 * login [ROOTUSER]
 ```bash
-  #set hostname  
-  hostname  
-  hostnamectl set-hostname [HOSTNAME]  
-  hostnamectl 
-  vi /etc/hostname 
-    [HOSTNAME] 
-  vi /etc/hosts 
-    [IPADDRESS] [HOSTNAME] [NAME] 
+#set hostname  
+hostname  
+hostnamectl set-hostname [HOSTNAME]  
+hostnamectl 
+vi /etc/hostname 
+  [HOSTNAME] 
+vi /etc/hosts 
+  [IPADDRESS] [HOSTNAME] [NAME] 
 ```

@@ -153,3 +153,7 @@ cd ~
 
 
 ## Other Helpful Commands
+```bash
+#check apps listening
+sudo netstat -tulpn | grep LISTEN
+```

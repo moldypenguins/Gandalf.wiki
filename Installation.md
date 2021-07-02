@@ -142,3 +142,14 @@ openssl req -new -newkey rsa:2048 -nodes -keyout yourdomain.key -out yourdomain.
 
 cd ~
 ```
+
+### Bilbo
+
+### Frodo
+
+### Gandalf
+
+### Sauron
+
+
+## Other Helpful Commands

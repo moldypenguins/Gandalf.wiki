@@ -12,8 +12,8 @@
 
 ## Server Setup
 * Login [ROOTUSER]
-```bash
-#set hostname  
+> set hostname 
+```bash 
 hostname  
 hostnamectl set-hostname [HOSTNAME]  
 hostnamectl 
@@ -113,3 +113,5 @@ npm -v
 sudo apt -y install gcc g++ make
 sudo npm install -g nodemon
 ```
+
+## Bot Setup

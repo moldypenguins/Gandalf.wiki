@@ -1,5 +1,5 @@
 ## Administration
-* !leavegroup [group id] 
+* !leavegroup [group id]  
   Leaves a group, supergroup, or channel.
 
 ## Attacks

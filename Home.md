@@ -1,3 +1,3 @@
 ## Table of Contents
-* [Installation](#)
+* [Installation](https://github.com/moldypenguins/Gandalf/wiki/Installation)
 * [Bot Commands](https://github.com/moldypenguins/Gandalf/wiki/Bot-Commands)

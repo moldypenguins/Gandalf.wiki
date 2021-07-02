@@ -61,6 +61,6 @@
 * `!cost <number> <ship>` Calculates the cost of producing the specified number of ships.
 * `!afford <x:y:z> <ship>` Calculates the number of a certain ship the planet can produce based on the most recent planet scan.
 * `!ship <ship>` Displays the stats of the specified ship.
-* `!launch <class|eta> <LT>` Calculates when ships should be launched to land at LT.
+* `!launch <class|eta> <land_tick>` Calculates when ships should be launched to land at land tick.
 
 ### Fun

@@ -43,7 +43,7 @@
 * `!lookup [@tg_user|pa_nick|x.y.z]`
 * `!intel <x:y|x:y:z> [alliance] [nick]` Displays or sets intel for given coords.
 * `!spam <alliance>` 
-* `!spamset <alliance> <coords_list>` Set alliance for multiple coords at once.
+* `!spamset <alliance> <x:y:z>...` Set alliance for multiple coords at once.
 * `!oomph <alliance> <ship_class>` List alliance ship counts versus given ship class.
 
 ### Members

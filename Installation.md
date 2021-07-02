@@ -144,13 +144,36 @@ cd ~
 ```
 
 ### Bilbo
+```bash
+node Bilbo.js [-s|--start YYYYMMDDThhZ]
+#Wait for the script to finish
+#Press Ctrl+C
+```
 
 ### Frodo
+```bash
+screen -dmS Frodo
+screen -r Frodo
+nodemon Frodo.js [-c|--havoc] [-o|--overwrite]
+#Press Ctrl+A+D
+```
 
 ### Gandalf
+```bash
+screen -dmS Gandalf
+screen -r Gandalf
+nodemon Gandalf.js
+#Press Ctrl+A+D
+```
 
 ### Sauron
-
+```bash
+#ln -s node_modules/@fortawesome/fontawesome-free/webfonts/ public/
+screen -dmS Sauron
+screen -r Sauron
+nodemon Sauron.js
+#Press Ctrl+A+D
+```
 
 ## Other Helpful Commands
 ```bash

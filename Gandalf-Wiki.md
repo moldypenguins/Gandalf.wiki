@@ -1,5 +1,3 @@
-# Gandalf Wiki
-
-## Table of Contents
+# Table of Contents
 * [Installation](#)
 * [Configuration](#)

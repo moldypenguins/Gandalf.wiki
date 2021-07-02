@@ -2,6 +2,8 @@
 * `<>` Required Parameter
 * `[]` Optional Parameter 
 * `|` OR
+* `+` AND/OR
+* `...` Multiple Parameters Allowed
 
 ## Characters
 * `!` Public Reply
@@ -43,8 +45,13 @@
 * `!oomph <alliance> <ship_class>` List alliance ship counts versus given ship class.
 
 ### Members
+* `!contact <pa_nick>` Displays a users TG username.
+* `!lookup [@tg_user|pa_nick|x.y.z]`
 
 ### Scans
+* `!req <x:y:z> <p+d+n+j+a>` Request scan(s) for given coords.
+* `!reqcancel <id>` Cancel a scan request.
+* `!findscan <x:y:z> <p+d+n+j+a>` Find scan(s) for given coords.
 
 ### Ships
 

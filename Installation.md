@@ -11,7 +11,7 @@
 * [DATABASEPASS] = abcd1234
 
 ## Server Setup
-* login [ROOTUSER]
+* Login [ROOTUSER]
 ```bash
 #set hostname  
 hostname  
@@ -76,4 +76,40 @@ sudo vi jail.local
   destemail = [USEREMAIL]
   action = %(action_mw)s 
 sudo /etc/init.d/fail2ban restart
+cd ~
+```
+```bash
+#install ntupdate
+sudo apt install ntpdate
+sudo ntpdate time.windows.com
+```
+```bash
+#install mongodb
+wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
+sudo vi /etc/apt/sources.list.d/mongodb-org-4.2.list
+deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.2 multiverse
+sudo apt-get update
+sudo apt-get install -y mongodb-org
+#sudo vi /etc/mongod.conf
+#  port: 27017
+#start mongod on boot
+sudo systemctl enable mongod
+#start mongod
+sudo systemctl start mongod
+sudo systemctl status mongod
+#test mongo
+mongo
+exit
+```
+```bash
+#install node.js/npm/nodemon
+curl -sL https://deb.nodesource.com/setup_14.x -o setup_14.sh
+sudo sh ./setup_14.sh
+sudo apt update
+sudo apt-get install -y nodejs
+node -v
+#sudo apt install npm
+npm -v
+sudo apt -y install gcc g++ make
+sudo npm install -g nodemon
 ```

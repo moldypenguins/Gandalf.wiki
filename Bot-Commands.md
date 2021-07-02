@@ -1,6 +1,8 @@
 ## Legend
 * `<>` Required Parameter
 * `[]` Optional Parameter 
+* `!` Public Reply
+* `.` Private Reply
 
 ## Commands
 * `!help` 

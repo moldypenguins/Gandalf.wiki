@@ -137,7 +137,7 @@ cp views/content/dashboard.example.html views/content/dashboard.html
 vi views/content/dashboard.html
 #do the same for the remaining content files...
 
-####Symbolic Links
+#Symbolic Links
 ln -sf ../node_modules/jquery/dist/jquery.min.js ./public/scripts/jquery.min.js
 ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js ./public/scripts/popper.min.js
 ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js.map ./public/scripts/popper.min.js.map
@@ -155,7 +155,6 @@ ln -sf ../node_modules/intl-tel-input/build/css/intlTelInput.min.css ./public/st
 ln -sf ../node_modules/intl-tel-input/build/js/intlTelInput-jquery.min.js ./public/scripts/intlTelInput-jquery.min.js
 ln -sf ../node_modules/intl-tel-input/build/js/utils.js ./public/scripts/intlTelInput-utils.js
 ln -sf ../node_modules/intl-tel-input/build/img/ ./public/flags
-
 
 cd ssl/
 openssl req -new -newkey rsa:2048 -nodes -keyout yourdomain.key -out yourdomain.csr

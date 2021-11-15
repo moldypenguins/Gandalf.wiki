@@ -103,8 +103,9 @@ exit
 ```
 ```bash
 #install node.js/npm/nodemon
-curl -sL https://deb.nodesource.com/setup_14.x -o setup_14.sh
-sudo sh ./setup_14.sh
+#curl -sL https://deb.nodesource.com/setup_14.x -o setup_14.sh
+curl -sL https://deb.nodesource.com/setup_16.x -o setup_16.sh
+sudo sh ./setup_16.sh
 sudo apt update
 sudo apt-get install -y nodejs
 node -v

@@ -147,7 +147,7 @@ vi views/content/dashboard.html
 #do the same for the remaining content files...if required
 
 #Symbolic Links (if not created automatically after install)
-cd ~/MiddleEarth/public/
+cd ~/MiddleEarth/
 ln -sf ../../node_modules/jquery/dist/jquery.min.js ./public/scripts/jquery.min.js
 ln -sf ../../node_modules/@popperjs/core/dist/umd/popper.min.js ./public/scripts/popper.min.js
 ln -sf ../../node_modules/@popperjs/core/dist/umd/popper.min.js.map ./public/scripts/popper.min.js.map

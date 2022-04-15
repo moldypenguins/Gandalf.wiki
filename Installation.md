@@ -50,10 +50,12 @@ exit
 ```bash
 #install fail2ban/sendmail
 sudo apt-get update
+sudo apt-get upgrade
 sudo apt-get install fail2ban
 sudo apt-get install sendmail
 #sudo vi /etc/mail/sendmail.conf
 sudo sendmailconfig
+-put sendmail config instructions here
 ```
 ```bash
 #configure fail2ban/sendmail

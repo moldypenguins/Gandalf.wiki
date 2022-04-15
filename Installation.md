@@ -147,22 +147,23 @@ vi views/content/dashboard.html
 #do the same for the remaining content files...if required
 
 #Symbolic Links (if not created automatically after install)
-ln -sf ../node_modules/jquery/dist/jquery.min.js ./public/scripts/jquery.min.js
-ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js ./public/scripts/popper.min.js
-ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js.map ./public/scripts/popper.min.js.map
-ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js.flow ./public/scripts/popper.min.js.flow
-ln -sf ../node_modules/bootstrap/dist/js/bootstrap.min.js ./public/scripts/bootstrap.min.js
-ln -sf ../node_modules/bootstrap/dist/js/bootstrap.min.js.map ./public/scripts/bootstrap.min.js.map
-ln -sf ../node_modules/bootstrap/dist/css/bootstrap.min.css ./public/styles/bootstrap.min.css
-ln -sf ../node_modules/bootstrap/dist/css/bootstrap.min.css.map ./public/styles/bootstrap.min.css.map
-ln -sf ../node_modules/bootstrap-table/dist/bootstrap-table.min.js ./public/scripts/bootstrap-table.min.js
-ln -sf ../node_modules/bootstrap-table/dist/bootstrap-table.min.css ./public/styles/bootstrap-table.min.css
+cd ~/MiddleEarth/public/
+ln -sf ../../node_modules/jquery/dist/jquery.min.js ./public/scripts/jquery.min.js
+ln -sf ../../node_modules/@popperjs/core/dist/umd/popper.min.js ./public/scripts/popper.min.js
+ln -sf ../../node_modules/@popperjs/core/dist/umd/popper.min.js.map ./public/scripts/popper.min.js.map
+ln -sf ../../node_modules/@popperjs/core/dist/umd/popper.min.js.flow ./public/scripts/popper.min.js.flow
+ln -sf ../../node_modules/bootstrap/dist/js/bootstrap.min.js ./public/scripts/bootstrap.min.js
+ln -sf ../../node_modules/bootstrap/dist/js/bootstrap.min.js.map ./public/scripts/bootstrap.min.js.map
+ln -sf ../../node_modules/bootstrap/dist/css/bootstrap.min.css ./public/styles/bootstrap.min.css
+ln -sf ../../node_modules/bootstrap/dist/css/bootstrap.min.css.map ./public/styles/bootstrap.min.css.map
+ln -sf ../../node_modules/bootstrap-table/dist/bootstrap-table.min.js ./public/scripts/bootstrap-table.min.js
+ln -sf ../../node_modules/bootstrap-table/dist/bootstrap-table.min.css ./public/styles/bootstrap-table.min.css
 ln -sf ../node_modules/@fortawesome/fontawesome-free/webfonts/ ./public/
-ln -sf ../node_modules/@fortawesome/fontawesome-free/css/all.min.css ./public/styles/fontawesome.min.css
-ln -sf ../node_modules/clipboard/dist/clipboard.min.js ./public/scripts/clipboard.min.js
-ln -sf ../node_modules/intl-tel-input/build/css/intlTelInput.min.css ./public/styles/intlTelInput.min.css
-ln -sf ../node_modules/intl-tel-input/build/js/intlTelInput-jquery.min.js ./public/scripts/intlTelInput-jquery.min.js
-ln -sf ../node_modules/intl-tel-input/build/js/utils.js ./public/scripts/intlTelInput-utils.js
+ln -sf ../../node_modules/@fortawesome/fontawesome-free/css/all.min.css ./public/styles/fontawesome.min.css
+ln -sf ../../node_modules/clipboard/dist/clipboard.min.js ./public/scripts/clipboard.min.js
+ln -sf ../../node_modules/intl-tel-input/build/css/intlTelInput.min.css ./public/styles/intlTelInput.min.css
+ln -sf ../../node_modules/intl-tel-input/build/js/intlTelInput-jquery.min.js ./public/scripts/intlTelInput-jquery.min.js
+ln -sf ../../node_modules/intl-tel-input/build/js/utils.js ./public/scripts/intlTelInput-utils.js
 ln -sf ../node_modules/intl-tel-input/build/img/ ./public/flags
 
 #ssl certificate

@@ -87,9 +87,9 @@ sudo ntpdate time.windows.com
 ```
 ```bash
 #install mongodb
-wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
-sudo vi /etc/apt/sources.list.d/mongodb-org-4.2.list
-deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.2 multiverse
+wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -
+sudo vi /etc/apt/sources.list.d/mongodb-org-5.0.list
+deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/5.0 multiverse
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 #sudo vi /etc/mongod.conf

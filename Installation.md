@@ -43,7 +43,8 @@ sudo vi /etc/ssh/sshd_config
     PasswordAuthentication no
     PermitEmptyPasswords no
     ChallengeResponseAuthentication no
-/etc/init.d/ssh restart
+sudo systemctl restart sshd
+#/etc/init.d/ssh restart
 exit
 ```
 * Login [USERNAME]
@@ -60,7 +61,7 @@ sudo sendmailconfig
 ```bash
 #configure fail2ban/sendmail
 sudo vi /etc/default/ufw
-IPV6=yes
+  IPV6=yes
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw allow http
@@ -89,7 +90,7 @@ sudo ntpdate time.windows.com
 #install mongodb
 wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -
 sudo vi /etc/apt/sources.list.d/mongodb-org-5.0.list
-deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/5.0 multiverse
+  deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/5.0 multiverse
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 #sudo vi /etc/mongod.conf
@@ -121,27 +122,31 @@ sudo npm install -g nodemon
 ## Bot Setup
 ```bash
 #git clone https://github.com/moldypenguins/Gandalf MiddleEarth
+-put instructions for using github (preferred method)
+
+#download specific version
 wget https://github.com/moldypenguins/Gandalf/archive/refs/tags/v0.4.5-beta.tar.gz
 mkdir MiddleEarth
 tar -xf v0.4.5-beta.tar.gz -C MiddleEarth
-mv MiddleEarth/Gandalf-0.4.5-beta/* MiddleEarth/
-mv MiddleEarth/Gandalf-0.4.5-beta/.idea/ MiddleEarth/
-mv MiddleEarth/Gandalf-0.4.5-beta/.gitignore MiddleEarth/
-mv MiddleEarth/Gandalf-0.4.5-beta/.github/ MiddleEarth/
+#mv MiddleEarth/Gandalf-0.4.5-beta/* MiddleEarth/
+#mv MiddleEarth/Gandalf-0.4.5-beta/.idea/ MiddleEarth/
+#mv MiddleEarth/Gandalf-0.4.5-beta/.gitignore MiddleEarth/
+#mv MiddleEarth/Gandalf-0.4.5-beta/.github/ MiddleEarth/
 rm -R MiddleEarth/Gandalf-0.4.5-beta/
+
 cd MiddleEarth
 ll
 sudo npm install
 sudo npm audit fix
 #create config.js
-cp config.example.js config.js
-vi config.js
+cp Config.example.js Config.js
+vi Config.js
 #create page content
 cp views/content/dashboard.example.html views/content/dashboard.html
 vi views/content/dashboard.html
-#do the same for the remaining content files...
+#do the same for the remaining content files...if required
 
-#Symbolic Links
+#Symbolic Links (if not created automatically after install)
 ln -sf ../node_modules/jquery/dist/jquery.min.js ./public/scripts/jquery.min.js
 ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js ./public/scripts/popper.min.js
 ln -sf ../node_modules/@popperjs/core/dist/umd/popper.min.js.map ./public/scripts/popper.min.js.map
@@ -160,6 +165,8 @@ ln -sf ../node_modules/intl-tel-input/build/js/intlTelInput-jquery.min.js ./publ
 ln -sf ../node_modules/intl-tel-input/build/js/utils.js ./public/scripts/intlTelInput-utils.js
 ln -sf ../node_modules/intl-tel-input/build/img/ ./public/flags
 
+#ssl certificate
+-suggest using cloudflare
 cd ssl/
 openssl req -new -newkey rsa:2048 -nodes -keyout yourdomain.key -out yourdomain.csr
 
@@ -178,7 +185,7 @@ node Bilbo.js [-s|--start YYYYMMDDThhZ]
 screen -dmS Frodo
 screen -r Frodo
 nodemon Frodo.js [-c|--havoc] [-o|--overwrite]
-#Press Ctrl+A+D
+Press Ctrl+A, D
 ```
 
 ### Gandalf
@@ -186,7 +193,7 @@ nodemon Frodo.js [-c|--havoc] [-o|--overwrite]
 screen -dmS Gandalf
 screen -r Gandalf
 nodemon Gandalf.js
-#Press Ctrl+A+D
+Press Ctrl+A, D
 ```
 
 ### Sauron
@@ -194,8 +201,8 @@ nodemon Gandalf.js
 #ln -s node_modules/@fortawesome/fontawesome-free/webfonts/ public/
 screen -dmS Sauron
 screen -r Sauron
-nodemon Sauron.js
-#Press Ctrl+A+D
+sudo nodemon Sauron.js
+#Press Ctrl+A, D
 ```
 
 ## Other Helpful Commands
